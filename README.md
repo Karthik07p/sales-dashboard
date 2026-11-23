@@ -16,3 +16,5 @@ python build.py              # embeds it into template_portfolio.html -> index.h
 Open `index.html` directly in a browser; there is no server or build step.
 
 Karthik Pandurangan
+
+**International demo (sample data):** `international/index.html`: USA, Canada and Middle East tabs, calls with remarks, meetings and pipeline. Live: https://karthik07p.github.io/projects/sales-dashboard/international/
