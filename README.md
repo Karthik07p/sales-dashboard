@@ -17,4 +17,4 @@ Open `index.html` directly in a browser; there is no server or build step.
 
 Karthik Pandurangan
 
-**International demo (sample data):** `international/index.html`: USA, Canada and Middle East tabs, calls with remarks, meetings and pipeline. Live: https://karthik07p.github.io/projects/sales-dashboard/international/
+**International demo (sample data):** `international/index.html`: USA and Canada outreach in Eastern Time: Overview, Meetings, Deals, Calls and Next activity views, calls with remarks, meetings and pipeline across four pipelines. Live: https://karthik07p.github.io/projects/sales-dashboard/international/
